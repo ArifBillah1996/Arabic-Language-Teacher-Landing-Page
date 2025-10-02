@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arabic With Your Name — Learn Arabic Online</title>
+  <meta name="description" content="Learn Arabic online with a friendly teacher. One-to-one & group lessons for speaking, Qur’anic Arabic, and exam prep." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Basic focus outline for accessibility */
+    :focus { outline: 2px solid #0f172a; outline-offset: 2px; }
+  </style>
+</head>
+<body class="min-h-screen bg-white text-slate-800">
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="h-10 w-10 rounded-2xl bg-slate-900 text-white grid place-items-center font-semibold">AR</div>
+        <div>
+          <p class="font-bold leading-none">Arabic With <span class="text-slate-900">Your Name</span></p>
+          <p class="text-xs text-slate-500 leading-none">Modern, friendly Arabic lessons</p>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6">
+        <a href="#courses" class="text-sm hover:text-slate-900 text-slate-600">Courses</a>
+        <a href="#pricing" class="text-sm hover:text-slate-900 text-slate-600">Pricing</a>
+        <a href="#testimonials" class="text-sm hover:text-slate-900 text-slate-600">Reviews</a>
+        <a href="#about" class="text-sm hover:text-slate-900 text-slate-600">About</a>
+        <a href="#faq" class="text-sm hover:text-slate-900 text-slate-600">FAQ</a>
+        <a href="#contact" class="inline-flex items-center rounded-xl px-4 py-2 text-sm font-semibold bg-slate-900 text-white hover:bg-slate-800">
+          Free Trial Lesson
+        </a>
+      </nav>
+      <button id="menuBtn" class="md:hidden inline-flex items-center justify-center h-10 w-10 rounded-xl border" aria-label="Toggle menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+      </button>
+    </div>
+    <div id="mobileNav" class="hidden md:hidden border-t">
+      <div class="px-4 py-3 space-y-2">
+        <a href="#courses" class="block w-full text-left text-sm py-2">Courses</a>
+        <a href="#pricing" class="block w-full text-left text-sm py-2">Pricing</a>
+        <a href="#testimonials" class="block w-full text-left text-sm py-2">Reviews</a>
+        <a href="#about" class="block w-full text-left text-sm py-2">About</a>
+        <a href="#faq" class="block w-full text-left text-sm py-2">FAQ</a>
+        <a href="#contact" class="block text-center rounded-xl px-4 py-2 text-sm font-semibold bg-slate-900 text-white">Free Trial Lesson</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24 grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900">
+          Learn Arabic with Confidence
+        </h1>
+        <p class="mt-4 text-slate-600 text-lg">
+          One‑to‑one & group lessons for beginners to advanced. Focus on speaking, Qur’anic Arabic, and exam prep.
+        </p>
+        <div class="mt-6 flex flex-wrap items-center gap-3">
+          <a href="#contact" class="rounded-2xl px-6 py-3 bg-slate-900 text-white font-semibold hover:bg-slate-800">Book a Free Trial</a>
+          <a href="#courses" class="rounded-2xl px-6 py-3 border font-semibold hover:bg-slate-50">See Courses</a>
+        </div>
+        <div class="mt-6 flex items-center gap-4 text-sm text-slate-500">
+          <div class="flex -space-x-2">
+            <div class="h-8 w-8 rounded-full ring-2 ring-white bg-slate-200"></div>
+            <div class="h-8 w-8 rounded-full ring-2 ring-white bg-slate-200"></div>
+            <div class="h-8 w-8 rounded-full ring-2 ring-white bg-slate-200"></div>
+            <div class="h-8 w-8 rounded-full ring-2 ring-white bg-slate-200"></div>
+          </div>
+          <span>1,200+ lessons delivered · 4.9★ average rating</span>
+        </div>
+      </div>
+      <div class="relative">
+        <div class="aspect-video rounded-3xl overflow-hidden shadow">
+          <img
+            src="https://images.pexels.com/photos/9127128/pexels-photo-9127128.jpeg"
+            alt="Arabic learning illustration"
+            class="h-full w-full object-cover"https://images.pexels.com/photos/9127128/pexels-photo-9127128.jpeg
+          />
+        </div>
+        <div class="absolute -bottom-6 -right-6 bg-white rounded-2xl shadow p-4 border">
+          <p class="text-sm font-semibold">Live on Zoom / Google Meet</p>
+          <p class="text-xs text-slate-500">Flexible scheduling · Homework feedback</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section class="border-t" id="benefits">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14">
+      <h2 class="text-2xl sm:text-3xl font-bold">Why learn with me?</h2>
+      <div class="mt-8 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="rounded-2xl border p-5 hover:shadow-sm transition">
+          <p class="font-semibold">Native‑level Teacher</p>
+          <p class="text-sm text-slate-600 mt-1">Clear explanations in English/Bangla/Arabic</p>
+        </div>
+        <div class="rounded-2xl border p-5 hover:shadow-sm transition">
+          <p class="font-semibold">Structured Curriculum</p>
+          <p class="text-sm text-slate-600 mt-1">Step‑by‑step lessons with PDFs & quizzes</p>
+        </div>
+        <div class="rounded-2xl border p-5 hover:shadow-sm transition">
+          <p class="font-semibold">Speaking Focus</p>
+          <p class="text-sm text-slate-600 mt-1">Real‑life dialogues & pronunciation drills</p>
+        </div>
+        <div class="rounded-2xl border p-5 hover:shadow-sm transition">
+          <p class="font-semibold">Flexible</p>
+          <p class="text-sm text-slate-600 mt-1">Online, any timezone, rescheduling friendly</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section id="courses" class="border-t">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14">
+      <h2 class="text-2xl sm:text-3xl font-bold">Courses</h2>
+      <p class="text-slate-600 mt-2">Choose a track that matches your goal.</p>
+      <div class="mt-8 grid lg:grid-cols-3 gap-6">
+        <div class="rounded-2xl border p-6 bg-white">
+          <p class="font-semibold text-lg">Beginner Spoken Arabic</p>
+          <p class="text-sm text-slate-600 mt-1">Alphabet to daily conversations in 8 weeks.</p>
+          <ul class="mt-4 space-y-2 text-sm text-slate-700 list-disc list-inside">
+            <li>Arabic script & sounds</li>
+            <li>1000+ core words</li>
+            <li>Survival phrases</li>
+          </ul>
+          <div class="mt-5">
+            <a href="#contact" class="inline-flex rounded-xl px-4 py-2 text-sm font-semibold bg-slate-900 text-white hover:bg-slate-800">Try a free class</a>
+          </div>
+        </div>
+        <div class="rounded-2xl border p-6 bg-white">
+          <p class="font-semibold text-lg">Qur’anic Arabic Basics</p>
+          <p class="text-sm text-slate-600 mt-1">Grammar & vocabulary to understand short surahs.</p>
+          <ul class="mt-4 space-y-2 text-sm text-slate-700 list-disc list-inside">
+            <li>Sarf & Nahw intro</li>
+            <li>Tajwid support</li>
+            <li>Weekly recitation</li>
+          </ul>
+          <div class="mt-5">
+            <a href="#contact" class="inline-flex rounded-xl px-4 py-2 text-sm font-semibold bg-slate-900 text-white hover:bg-slate-800">Try a free class</a>
+          </div>
+        </div>
+        <div class="rounded-2xl border p-6 bg-white">
+          <p class="font-semibold text-lg">Intensive 1‑to‑1 Coaching</p>
+          <p class="text-sm text-slate-600 mt-1">Customized plan for exams, travel, or work.</p>
+          <ul class="mt-4 space-y-2 text-sm text-slate-700 list-disc list-inside">
+            <li>Diagnostic test</li>
+            <li>Personalized homework</li>
+            <li>Progress tracking</li>
+          </ul>
+          <div class="mt-5">
+            <a href="#contact" class="inline-flex rounded-xl px-4 py-2 text-sm font-semibold bg-slate-900 text-white hover:bg-slate-800">Try a free class</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="border-t bg-slate-50/60">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14">
+      <h2 class="text-2xl sm:text-3xl font-bold">Pricing</h2>
+      <p class="text-slate-600 mt-2">Simple options. Bulk discounts available.</p>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <div class="rounded-2xl border bg-white p-6">
+          <p class="font-semibold">Starter</p>
+          <div class="mt-2 flex items-end gap-1">
+            <span class="text-3xl font-extrabold">$15</span>
+            <span class="text-slate-500">/lesson</span>
+          </div>
+          <ul class="mt-4 space-y-2 text-sm text-slate-700 list-disc list-inside">
+            <li>1× 60‑min lesson</li>
+            <li>Homework</li>
+            <li>Email support</li>
+          </ul>
+          <div class="mt-5">
+            <a href="#contact" class="inline-flex rounded-xl px-4 py-2 text-sm font-semibold bg-slate-900 text-white hover:bg-slate-800">Get started</a>
+          </div>
+        </div>
+        <div class="rounded-2xl border bg-white p-6">
+          <p class="font-semibold">Standard</p>
+          <div class="mt-2 flex items-end gap-1">
+            <span class="text-3xl font-extrabold">$65</span>
+            <span class="text-slate-500">/5 lessons</span>
+          </div>
+          <ul class="mt-4 space-y-2 text-sm text-slate-700 list-disc list-inside">
+            <li>5× 60‑min lessons</li>
+            <li>Quiz feedback</li>
+            <li>Priority scheduling</li>
+          </ul>
+          <div class="mt-5">
+            <a href="#contact" class="inline-flex rounded-xl px-4 py-2 text-sm font-semibold bg-slate-900 text-white hover:bg-slate-800">Get started</a>
+          </div>
+        </div>
+        <div class="rounded-2xl border bg-white p-6">
+          <p class="font-semibold">Pro</p>
+          <div class="mt-2 flex items-end gap-1">
+            <span class="text-3xl font-extrabold">$120</span>
+            <span class="text-slate-500">/10 lessons</span>
+          </div>
+          <ul class="mt-4 space-y-2 text-sm text-slate-700 list-disc list-inside">
+            <li>10× 60‑min lessons</li>
+            <li>Mock interviews</li>
+            <li>Certificate</li>
+          </ul>
+          <div class="mt-5">
+            <a href="#contact" class="inline-flex rounded-xl px-4 py-2 text-sm font-semibold bg-slate-900 text-white hover:bg-slate-800">Get started</a>
+          </div>
+        </div>
+      </div>
+      <p class="text-xs text-slate-500 mt-4">* Replace USD with your local currency. Add payment links (Stripe/PayPal/bKash) as needed.</p>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="border-t">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14">
+      <h2 class="text-2xl sm:text-3xl font-bold">Student Reviews</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <figure class="rounded-2xl border p-6 bg-white">
+          <blockquote class="text-slate-700">“Best Arabic tutor I’ve had—clear and patient.”</blockquote>
+          <figcaption class="mt-3 text-sm text-slate-500">— Farhana, Dhaka</figcaption>
+        </figure>
+        <figure class="rounded-2xl border p-6 bg-white">
+          <blockquote class="text-slate-700">“My Tajwid improved in 4 weeks!”</blockquote>
+          <figcaption class="mt-3 text-sm text-slate-500">— Imran, Chittagong</figcaption>
+        </figure>
+        <figure class="rounded-2xl border p-6 bg-white">
+          <blockquote class="text-slate-700">“Practical speaking practice every class.”</blockquote>
+          <figcaption class="mt-3 text-sm text-slate-500">— Sazzad, Sylhet</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="border-t bg-slate-50/60">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 grid lg:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-bold">About the Teacher</h2>
+        <p class="mt-4 text-slate-600">I am Your Name, an Arabic language teacher with X years of experience teaching students from Bangladesh and around the world. I specialize in spoken Arabic, Qur’anic Arabic, and exam preparation. My approach combines clarity, consistency, and real‑life practice.</p>
+        <ul class="mt-4 space-y-2 list-disc list-inside text-slate-700">
+          <li>BA/MA in Arabic (replace with your credentials)</li>
+          <li>Certified Tajwid instructor (if applicable)</li>
+          <li>TEFL/Teaching certificates (optional)</li>
+        </ul>
+      </div>
+      <div class="rounded-3xl border bg-white p-6">
+        <p class="font-semibold">Short Arabic Bio (RTL)</p>
+        <p class="mt-2 text-slate-700" dir="rtl">
+          أُدَرِّسُ اللُّغَةَ العَرَبِيَّةَ لِجَمِيعِ المُسْتَوَيَاتِ. أُرَكِّزُ عَلَى المُحَادَثَةِ وَقِرَاءَةِ القُرْآنِ وَقَوَاعِدِ اللُّغَةِ. سَأُسَاعِدُكَ عَلَى التَّقَدُّمِ خُطْوَةً خُطْوَةً بِطَرِيقَةٍ سَهْلَةٍ وَوَاضِحَةٍ.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="border-t">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14">
+      <h2 class="text-2xl sm:text-3xl font-bold">FAQ</h2>
+      <div class="mt-6 grid md:grid-cols-2 gap-6">
+        <div class="rounded-2xl border p-5">
+          <p class="font-semibold">How are the classes delivered?</p>
+          <p class="text-sm text-slate-600 mt-1">Live on Zoom or Google Meet. You’ll receive a link and class materials in advance.</p>
+        </div>
+        <div class="rounded-2xl border p-5">
+          <p class="font-semibold">Do you provide materials?</p>
+          <p class="text-sm text-slate-600 mt-1">Yes. PDFs, vocab lists, audio files, and homework are included.</p>
+        </div>
+        <div class="rounded-2xl border p-5">
+          <p class="font-semibold">Can I reschedule?</p>
+          <p class="text-sm text-slate-600 mt-1">Yes. Please inform 12–24 hours in advance.</p>
+        </div>
+        <div class="rounded-2xl border p-5">
+          <p class="font-semibold">Which levels do you teach?</p>
+          <p class="text-sm text-slate-600 mt-1">From absolute beginners to advanced (A0–C1).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="border-t bg-slate-900 text-white">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 grid lg:grid-cols-2 gap-10">
+      <div>
+        <h2 class="text-2xl sm:text-3xl font-bold">Book a Free Trial</h2>
+        <p class="mt-3 text-slate-300">Tell me about your goals. I’ll reply with available slots within 24 hours.</p>
+        <form class="mt-6 grid gap-4 max-w-lg" onsubmit="event.preventDefault(); alert('Thanks! I will reply by email.');">
+          <input required placeholder="Your name" class="w-full rounded-xl bg-white/10 placeholder:text-slate-300 px-4 py-3 outline-none focus:ring focus:ring-white/20" />
+          <input required type="email" placeholder="Email" value="arifbillaharafat1996@gmail.com" class="w-full rounded-xl bg-white/10 placeholder:text-slate-300 px-4 py-3 outline-none focus:ring focus:ring-white/20" />
+          <input placeholder="WhatsApp (optional)" class="w-full rounded-xl bg-white/10 placeholder:text-slate-300 px-4 py-3 outline-none focus:ring focus:ring-white/20" />
+          <select class="w-full rounded-xl bg-white/10 px-4 py-3 outline-none focus:ring focus:ring-white/20">
+            <option>Choose a course</option>
+            <option>Beginner Spoken Arabic</option>
+            <option>Qur’anic Arabic Basics</option>
+            <option>Intensive 1‑to‑1 Coaching</option>
+          </select>
+          <textarea rows="5" placeholder="Your goals / preferred times" class="w-full rounded-xl bg-white/10 placeholder:text-slate-300 px-4 py-3 outline-none focus:ring focus:ring-white/20"></textarea>
+          <button type="submit" class="rounded-2xl px-6 py-3 bg-white text-slate-900 font-semibold hover:bg-slate-100">Send</button>
+        </form>
+        <div class="mt-6 text-sm text-slate-300">
+          <p>Or message on WhatsApp: <a href="https://wa.me/000000000000" class="underline">+880 1X‑XXXX‑XXXX</a></p>
+          <p>Email: <a href="mailto:arifbillaharafat1996@gmail.com" class="underline">arifbillaharafat1996@gmail.com</a></p>
+        </div>
+      </div>
+      <div class="bg-white rounded-3xl p-6 text-slate-800">
+        <p class="font-semibold">What you’ll get</p>
+        <ul class="mt-3 space-y-2 text-sm text-slate-700 list-disc list-inside">
+          <li>Personal study plan based on your goals</li>
+          <li>Weekly progress report & feedback</li>
+          <li>Pronunciation drills & speaking practice</li>
+          <li>Downloadable resources (PDF/Audio)</li>
+        </ul>
+        <div class="mt-6 rounded-2xl border p-4">
+          <p class="text-sm font-semibold">Trial Lesson Includes</p>
+          <p class="text-sm text-slate-600 mt-1">Level check · 20‑min mini‑lesson · Q&amp;A · Next‑steps roadmap</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 grid md:grid-cols-3 gap-8">
+      <div>
+        <p class="font-semibold">Arabic With Your Name</p>
+        <p class="text-sm text-slate-600 mt-2">High‑impact lessons, friendly teaching, flexible schedules.</p>
+      </div>
+      <div>
+        <p class="font-semibold">Quick links</p>
+        <ul class="mt-2 text-sm text-slate-600 space-y-2">
+          <li><a href="#courses" class="hover:underline">Courses</a></li>
+          <li><a href="#pricing" class="hover:underline">Pricing</a></li>
+          <li><a href="#testimonials" class="hover:underline">Reviews</a></li>
+          <li><a href="#about" class="hover:underline">About</a></li>
+          <li><a href="#faq" class="hover:underline">FAQ</a></li>
+          <li><a href="#contact" class="hover:underline">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="font-semibold">Contact</p>
+        <ul class="mt-2 text-sm text-slate-600 space-y-1">
+          <li>Email: <a href="mailto:arifbillaharafat1996@gmail.com" class="underline">arifbillaharafat1996@gmail.com</a></li>
+          <li>WhatsApp: +880 1X‑XXXX‑XXXX</li>
+          <li>Facebook: /yourpage</li>
+        </ul>
+      </div>
+    </div>
+    <div class="text-center text-xs text-slate-500 pb-8">© <span id="year"></span> Arabic With Your Name. All rights reserved.</div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    document.getElementById('menuBtn').addEventListener('click', function () {
+      const nav = document.getElementById('mobileNav');
+      nav.classList.toggle('hidden');
+    });
+    // Year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
